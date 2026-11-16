@@ -11,5 +11,8 @@ The model contains five primary components:
 * Master.py
   This file contains classes specifying different versions of the Lowe-Thorneley kinetic scheme for N2 reduction in matrix form.
 * time_dependence.py
-  This file specifies initial conditions such as illumination time, SED concentration, the N2 partial pressure, and H2 partial pressure. This file initiates model evaluation. This script also reads fit parameters from the file fit_params.txt. To simulate product formation kinetics, this 
+  This file specifies initial conditions such as illumination time, SED concentration, the N2 partial pressure, and H2 partial pressure. This file initiates model evaluation. This script also reads fit parameters from the file fit_params.txt. To simulate product formation kinetics, this script should be run.
+
+
+This repository also contains the scripts needed to fit the model parameters to experimental datasets and to compute the covariances between model parameters. Details on these two processes can be found in the directories, "kinetic_fits" and "FIM".
 
