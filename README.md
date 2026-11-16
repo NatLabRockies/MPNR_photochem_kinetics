@@ -3,7 +3,7 @@ This repository contains the code for the photochemical kinetic model presented 
 The model contains five primary components:
 
 * photochem_params.txt (and fit_params.txt)
-  This file specifies the model parameters including the rate constants, equilibrium constants, concentrations, illumination power, and light pathlength. Parameters can also be specified in the file fit_params.txt which is read my the script time_dependence.py. The parameters specified in fit_params.txt supercede those specified in photochem_params.txt and should be specified in the following order, $'k_{ET}'$, $'k_{HT(HQ)}'$
+  This file specifies the model parameters including the rate constants, equilibrium constants, concentrations, illumination power, and light pathlength. Parameters can also be specified in the file fit_params.txt which is read my the script time_dependence.py. The parameters specified in fit_params.txt supercede those specified in photochem_params.txt and should be specified in the following order, $k_{ET}$, $k_{HT(HQ)}$, $k_{ET(BQ)}$, $k_{BET}$, $k_{HP2}$, $k_{HP3}$, $k_{HP4}$, $k_{re}$, $k_{oa}$, $k_{to}$. Additional parameters can be specified this way, or the order can be changed, by updating line 12 of time_dependence.py.
 * photochem_turnover.py
   This script computes the rates of catalytic electron delivery, catalyst (MoFe protein) oxidation, and donor-acceptor exchange from the specified model parameters.
 * product_formation.py
