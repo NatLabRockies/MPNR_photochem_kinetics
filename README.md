@@ -1,5 +1,15 @@
 This repository contains the code for the photochemical kinetic model presented in Dahl et al. Cell Rep. Phys. Sci. 2026.
 
-The model contains four primary components:
+The model contains five primary components:
 
+* photochem_params.txt (and fit_params.txt)
+  This file specifies the model parameters including the rate constants, equilibrium constants, concentrations, illumination power, and light pathlength. Parameters can also be specified in the file fit_params.txt which is read my the script time_dependence.py. The parameters specified in fit_params.txt supercede those specified in photochem_params.txt and should be specified in the following order, $'k_{ET}'$, $'k_{HT(HQ)}'$
+* photochem_turnover.py
+  This script computes the rates of catalytic electron delivery, catalyst (MoFe protein) oxidation, and donor-acceptor exchange from the specified model parameters.
+* product_formation.py
+  This script feeds the specified model parameters through the photochem_turnover script and incorporates the computed rates into the rate equations for the N2 reduction reaction. The rates equations are integrated using the 4th-order Runge-Kutta method using an adaptive timestep. Throughout the integration process, the photochem_turnover script is rerun, updating the photochemical rates as the reactant and product concentrations change over time.
+* Master.py
+  This file contains classes specifying different versions of the Lowe-Thorneley kinetic scheme for N2 reduction in matrix form.
+* time_dependence.py
+  This file specifies initial conditions such as illumination time, SED concentration, the N2 partial pressure, and H2 partial pressure. This file initiates model evaluation. This script also reads fit parameters from the file fit_params.txt. To simulate product formation kinetics, this 
 
