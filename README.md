@@ -1,4 +1,6 @@
-This repository contains the code for the photochemical kinetic model presented in Dahl et al. Cell Rep. Phys. Sci. 2026.
+This repository contains the code for the photochemical kinetic model presented in Dahl et al. Cell Rep. Phys. Sci. 2026. 
+
+This code has been published as a software record (SWR 27-035) and is available at https://doi.org/10.11578/dc.20261216.1
 
 The model contains five primary components:
 
